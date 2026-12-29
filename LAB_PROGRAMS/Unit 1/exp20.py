@@ -1,3 +1,6 @@
+# 20. In an inventory management system, use Bellman’s equation to find the optimal policy for
+# ordering stock. Implement this in Python and demonstrate how the optimal policy minimizes costs
+
 import numpy as np
 
 

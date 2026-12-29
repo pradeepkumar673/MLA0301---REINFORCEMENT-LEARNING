@@ -1,3 +1,7 @@
+# 11. Implement epsilon-greedy and softmax exploration strategies for an AI agent playing a
+# simple game (e.g., Tic-Tac-Toe). Compare the performance of these strategies in terms of win
+# rates and computational steps in Python.
+
 import random
 import time
 import numpy as np

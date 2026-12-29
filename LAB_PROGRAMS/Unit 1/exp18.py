@@ -1,3 +1,6 @@
+# 18. Simulate a k-armed bandit problem to optimize marketing campaign choices. Implement
+# epsilon-greedy, UCB, and Thompson Sampling algorithms in Python and evaluate their performance.
+
 import numpy as np
 
 

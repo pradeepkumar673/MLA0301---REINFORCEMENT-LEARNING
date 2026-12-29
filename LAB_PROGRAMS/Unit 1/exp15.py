@@ -1,3 +1,6 @@
+# 15. Use Monte Carlo methods to evaluate a policy for predicting customer churn in a
+# subscription-based service. Implement this policy evaluation in Python and analyze the results.
+
 import random
 import numpy as np
 

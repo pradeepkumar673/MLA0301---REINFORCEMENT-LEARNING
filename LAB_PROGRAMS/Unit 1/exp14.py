@@ -1,3 +1,7 @@
+# 14. Simulate an RL framework to optimize a manufacturing process, where actions represent
+# different machine settings and rewards are based on product quality. Implement the environment,
+# policy, and value function in Python.
+
 import random
 import numpy as np
 
